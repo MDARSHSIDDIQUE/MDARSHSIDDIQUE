@@ -1,0 +1,62 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#101a33"/>
+      <stop offset="100%" stop-color="#1b0f3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Fira Code', Consolas, 'Courier New', monospace; }
+      .c { font-size: 15px; opacity: 0; animation: show 0.4s forwards; }
+      .k { fill: #ff7b72; } .t { fill: #79c0ff; } .s { fill: #a5d6ff; }
+      .a { fill: #d2a8ff; } .w { fill: #c9d1d9; } .g { fill: #8b949e; }
+      .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 0.9s; }
+      .l3 { animation-delay: 1.5s; } .l4 { animation-delay: 2.1s; }
+      .l5 { animation-delay: 2.7s; } .l6 { animation-delay: 3.3s; }
+      .l7 { animation-delay: 3.9s; }
+      .cursor { fill: #00d9ff; animation: blink 1s steps(1) infinite; }
+      .float { animation: float 4s ease-in-out infinite; }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="320" rx="16" fill="url(#bg)"/>
+
+  <!-- grid dots -->
+  <g fill="#ffffff" opacity="0.05">
+    <circle cx="600" cy="40" r="2"/><circle cx="640" cy="40" r="2"/><circle cx="680" cy="40" r="2"/>
+    <circle cx="720" cy="40" r="2"/><circle cx="760" cy="40" r="2"/><circle cx="800" cy="40" r="2"/>
+    <circle cx="840" cy="40" r="2"/><circle cx="880" cy="40" r="2"/><circle cx="920" cy="40" r="2"/>
+  </g>
+
+  <!-- terminal window -->
+  <rect x="30" y="30" width="480" height="260" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="30" y="30" width="480" height="34" rx="12" fill="#161b22"/>
+  <circle cx="56" cy="47" r="6" fill="#ff5f56"/>
+  <circle cx="78" cy="47" r="6" fill="#ffbd2e"/>
+  <circle cx="100" cy="47" r="6" fill="#27c93f"/>
+  <text x="270" y="52" fill="#8b949e" font-size="12">Arsh.java</text>
+
+  <text class="c l1" x="52" y="95"><tspan class="a">@RestController</tspan></text>
+  <text class="c l2" x="52" y="120"><tspan class="k">public class</tspan> <tspan class="t">Arsh</tspan> <tspan class="w">{</tspan></text>
+  <text class="c l3" x="76" y="147"><tspan class="t">String</tspan> <tspan class="w">role</tspan> = <tspan class="s">"Backend Developer"</tspan>;</text>
+  <text class="c l4" x="76" y="172"><tspan class="t">String</tspan> <tspan class="w">stack</tspan> = <tspan class="s">"Java | Spring Boot | SQL"</tspan>;</text>
+  <text class="c l5" x="76" y="197"><tspan class="t">String</tspan> <tspan class="w">product</tspan> = <tspan class="s">"Pharma DMS"</tspan>;</text>
+  <text class="c l6" x="76" y="227"><tspan class="k">void</tspan> <tspan class="a">build</tspan>() { <tspan class="g">// scalable APIs</tspan> }</text>
+  <text class="c l7" x="52" y="255"><tspan class="w">}</tspan></text>
+  <rect class="cursor" x="68" y="243" width="9" height="16"/>
+
+  <!-- name -->
+  <g class="float">
+    <text x="560" y="140" font-size="44" font-weight="700" fill="url(#name)">MD ARSH</text>
+    <text x="560" y="190" font-size="44" font-weight="700" fill="url(#name)">SIDDIQUE</text>
+  </g>
+  <text x="562" y="225" font-size="16" fill="#c9d1d9">Backend Developer  |  Java Engineer</text>
+  <text x="562" y="252" font-size="13" fill="#8b949e">Building secure and scalable systems for pharma</text>
+</svg>
