@@ -1,8 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=220&section=header&text=Md%20Arsh%20Siddique&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%7C%20Spring%20Boot&descAlignY=60&descSize=18" width="100%"/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Arsh+%F0%9F%91%8B;Backend+Developer+%F0%9F%92%BB;I+build+REST+APIs+with+Java+%E2%98%95;Currently+learning+Microservices+%F0%9F%9A%80;Open+to+internships+and+opportunities+%F0%9F%A4%9D)](https://git.io/typing-svg)
+<img src="https://raw.githubusercontent.com/MDARSHSIDDIQUE/MDARSHSIDDIQUE/main/assets/banner.svg" width="100%"/>
 
 <a href="https://www.linkedin.com/in/mdarshsiddique"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:arshsiddique01@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -14,19 +12,13 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class ArshSiddique {
-    String role = "Backend Developer";
-    String[] languages = {"Java", "SQL", "JavaScript"};
-    String[] learning = {"Microservices", "Spring Boot", "Docker"};
-    String goal = "Build scalable backend systems";
-}
-```
+I'm a **Backend Developer** who builds applications with **Java** and **Spring Boot**. I have hands-on experience with **monolithic architecture** and I'm now moving towards **microservices**.
 
-- 🔭 Building backend applications using **Java**
-- 🏗️ Experienced with **monolithic architecture**
-- 🌱 Now learning **Microservices**, **Spring Boot** and **Docker**
-- 💬 Ask me about **Java, REST APIs, Git**
+I have worked on a **Pharma Document Management System (DMS)** product with a separate Subscription Panel, Admin Panel and DMS Panel.
+
+- 🏗️ Monolithic architecture, REST APIs, role-based access
+- 🌱 Learning **Microservices**, **Spring Security (JWT)** and **Docker**
+- 💬 Ask me about **Java, REST APIs, SQL, Git**
 
 ## 🛠️ Tech Stack
 
@@ -35,22 +27,63 @@ public class ArshSiddique {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 </div>
 
-## 🚀 Featured Projects
+## 💊 Flagship Product: Pharma DMS
+
+A **Document Management System built for the pharmaceutical industry**, where documents like SOPs, policies, batch records and compliance files must be controlled, approved and traceable.
+
+The product is divided into **three panels**, each with its own role and purpose:
+
+| Panel | Who uses it | What it does |
+|---|---|---|
+| 💳 **Subscription Panel** | Companies and clients | Plan selection, onboarding, renewals, billing and subscription status |
+| 🛡️ **Admin Panel** | Platform administrators | Manage companies, users, roles, plans, access and system settings |
+| 📁 **DMS Panel** | Pharma company staff | Upload, review, approve, version and search controlled documents |
+
+### ✨ Key Features
+
+- 📄 **Document control:** upload, categorise and store documents in a structured way
+- 🔁 **Version control:** every revision is tracked, old versions stay available
+- ✅ **Approval workflow:** author → reviewer → approver, with status at each stage
+- 👥 **Role-based access:** users only see what their role allows
+- 🕵️ **Audit trail:** who viewed, edited or approved a document, and when
+- ⏰ **Review and expiry reminders:** notify before a document is due for review
+- 🔍 **Quick search:** find documents by title, type, status or department
+- 🏢 **Multi-company setup:** separate data and users per subscribed company
+
+### 🏗️ Architecture
+
+```mermaid
+flowchart LR
+    A[Subscription Panel] --> D[(Database)]
+    B[Admin Panel] --> D
+    C[DMS Panel] --> API[Java Backend APIs]
+    A --> API
+    B --> API
+    API --> D
+    API --> AUTH[Authentication and Roles]
+```
+
+**Tech:** `Java` `Spring Boot` `MySQL` `REST APIs` `HTML` `CSS` `JavaScript`
+
+> 🔒 The source code is private. I can walk through the architecture and my contributions in an interview.
+
+## 🚀 Other Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [**Task-Management-Backend**](https://github.com/MDARSHSIDDIQUE/Task-Management-Backend) | REST API backend for creating, updating and tracking tasks | `Java` `Spring Boot` `MySQL` |
-| [**Task-Management-Frontend**](https://github.com/MDARSHSIDDIQUE/Task-Management-Frontend) | Frontend interface for the task management app | `HTML` `CSS` `JavaScript` |
-| [**Week-Off-Entry-Project**](https://github.com/MDARSHSIDDIQUE/Week-Off-Entry-Project-) | Week-off entry form project | `HTML` |
+| [**Task-Management-Backend**](https://github.com/MDARSHSIDDIQUE/Task-Management-Backend) | REST API backend for creating and tracking tasks | `Java` |
+| [**Task-Management-Frontend**](https://github.com/MDARSHSIDDIQUE/Task-Management-Frontend) | Frontend for the task management app | `HTML` `CSS` `JavaScript` |
+| [**Week-Off-Entry-Project**](https://github.com/MDARSHSIDDIQUE/Week-Off-Entry-Project-) | Week-off entry form | `HTML` |
 
 ## 📊 GitHub Stats
 
@@ -65,7 +98,8 @@ public class ArshSiddique {
 
 ## 🎯 Roadmap 2026
 
-- [x] Learn Java and build monolithic applications
+- [x] Build monolithic applications with Java
+- [x] Build a multi-panel pharma DMS product
 - [ ] Master Spring Boot and Spring Security (JWT)
 - [ ] Learn Docker and deploy projects live
 - [ ] Build a microservices project
@@ -76,5 +110,3 @@ public class ArshSiddique {
 💡 *"First, solve the problem. Then, write the code."*
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
